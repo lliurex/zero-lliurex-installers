@@ -1,7 +1,7 @@
 {
-	"type":"snap",
+	"type":"file",
 	"pkg_list": [{"name":"audacity","key_store":"zero-lliurex-audacity-ai","custom_name":"Audacity with (AI) OpenVINO support","custom_icon":"audacity-ai.svg"}],
-	"script": {"name":"/usr/share/zero-lliurex-audacity-ai/audacity-ai_script","remove":true},
+	"script": {"name":"/usr/share/zero-lliurex-audacity-ai/audacity-ai_script","remove":true,"download":true, "getStatus":true},
 	"custom_icon_path":"/usr/share/zero-lliurex-audacity-ai/",
 	"zomando":"zero-lliurex-audacity-ai",
 	"check_meta": false
