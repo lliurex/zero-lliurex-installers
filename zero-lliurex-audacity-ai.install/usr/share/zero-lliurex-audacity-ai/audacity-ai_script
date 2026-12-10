@@ -6,6 +6,31 @@ ACTION="$1"
 
 case $ACTION in
 
+	getStatus)
+		TEST=$(snap list | grep audacity | cut -d " " -f 1)
+		if [[ ! -z "$TEST" ]];then
+                	echo 0
+		else
+			echo 1
+		fi
+
+	;;
+
+	download)
+
+		exit 0
+	;;
+
+	installPackage)
+		snap install audacity --channel=3/stable
+
+		TEST=$(snap list | grep audacity | cut -d " " -f 1)
+		if [[ -z "$TEST" ]];then
+                	exit 1
+		fi
+
+	;;
+
 	postInstall)
 
 		# just in case something failed. we need a fresh start
