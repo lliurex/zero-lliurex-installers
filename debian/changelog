@@ -1,3 +1,9 @@
+zero-lliurex-installers (0.451.40) jammy; urgency=medium
+
+  * Forcing installation of audactity 3 instead of latest.
+
+ -- Hector Garcia Huerta <hectorgh@gmail.com>  Wed, 16 Dec 2026 12:38:06 +0100
+
 zero-lliurex-installers (0.451.39) jammy; urgency=medium
 
   * zero-lliurex-anything-llm is now dummy package
